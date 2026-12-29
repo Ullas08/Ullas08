@@ -1,33 +1,35 @@
 # Ullas T
 
-B.Tech Computer Science and Engineering (Data Science), Dayananda Sagar University | Expected graduation: 2027
+**B.Tech Computer Science and Engineering (Data Science)** · Dayananda Sagar University · Expected graduation: 2027
 
-I am interested in applied machine learning, data science, and building reproducible software systems. My portfolio brings together academic projects, internship work, and practical data engineering experience.
+Interested in data analytics, applied machine learning and reproducible software systems. This portfolio brings together academic projects, internship work and data preparation experience.
 
-## Selected Projects
+[LinkedIn profile](https://www.linkedin.com/in/ullast/)
 
-| Project | Focus | Repository |
+## Selected projects
+
+| Project | Focus | Verified project evidence |
 | --- | --- | --- |
-| Aircraft Equipment Fault Detection | Predictive maintenance, sensor telemetry, model evaluation, Streamlit | [Source code and documentation](https://github.com/Ullas08/aircraft-equipment-fault-detection) |
-| ClassifAI | MobileNetV2 waste classification, Streamlit, sustainability insights | [Source code and documentation](https://github.com/Ullas08/ClassifAI) |
-| AI-Based Smart Attendance System | Computer vision, face recognition, Flask, attendance records | [Source code and documentation](https://github.com/Ullas08/ai-based-smart-attendance-system) |
-| Netflix Dataset Cleaning and Preprocessing | Python, pandas, data quality and reproducible preprocessing | [Source code and documentation](https://github.com/Ullas08/Task-1_data_cleaning) |
+| [Aircraft Equipment Fault Detection](https://github.com/Ullas08/aircraft-equipment-fault-detection) | Predictive maintenance, model comparison, Streamlit | 29 tests passed; saved SVM reproduced 95.8% accuracy and 0.899 F1 on the committed test set |
+| [Netflix Dataset Cleaning and Preprocessing](https://github.com/Ullas08/Task-1_data_cleaning) | Python, pandas, data quality | 8,807 input → 8,797 cleaned rows, zero duplicate output rows; reproduced committed output |
+| [ClassifAI](https://github.com/Ullas08/ClassifAI) | MobileNetV2, image classification, sustainability | App and four synthetic inference inputs verified; classification accuracy not independently measured |
+| [AI-Based Smart Attendance System](https://github.com/Ullas08/ai-based-smart-attendance-system) | Computer vision, Flask, attendance reporting | 12 functional checks passed with synthetic records; biometric accuracy not independently measured |
 
-## Internship Experience
+Collaborative project contributions and evaluation limitations are documented in the individual repositories.
+
+## Internship experience
 
 - **HealthPlix Technologies — Former Backend & DevOps Intern:** Exposure to Jenkins, AWS, Terraform and CI/CD workflows.
 - **Hindustan Aeronautics Limited (HAL) — Former IT Intern:** Worked on a machine learning project related to aircraft equipment fault detection and predictive maintenance.
 
-## Technical Interests
+## Technical interests
 
-- Data science and machine learning: Python, pandas, NumPy, scikit-learn, TensorFlow, OpenCV
-- Data analytics: SQL, Power BI, data preprocessing and visualization
-- Software and cloud: Flask, Streamlit, AWS, Jenkins, Terraform and CI/CD
+| Area | Tools and technologies |
+| --- | --- |
+| Data analytics | SQL, Power BI, Python, pandas, NumPy, data preprocessing and visualization |
+| Applied machine learning | scikit-learn, TensorFlow, OpenCV |
+| Software and cloud | Flask, Streamlit, AWS, Jenkins, Terraform, CI/CD |
 
 ## Certification
 
 Oracle Cloud Infrastructure 2025 Certified Data Science Professional
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/ullast/)
